@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apkUrl": "https://github.com/oloccufier-sketch/askim-releases/releases/download/v1.18/app-debug.apk",
-  "sha256": "3625960222ea71276a395c0103dd630e48a9d443b07de0c61fbeeb07284e6ea5",
-  "changelog": "love you dilos"
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apkUrl": "https://github.com/oloccufier-sketch/askim-releases/releases/download/v1.19/app-debug.apk",
+  "sha256": "sha256:b796cbc18bc644bbe784d2a8ea45d114a83dbcee5de0de80fa7619a90ba7d5fd",
+  "changelog": "SMALL UPDATE"
 }
