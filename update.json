@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.22",
-  "apkUrl": "https://github.com/oloccufier-sketch/askim-releases/releases/download/v1.22/app-debug.apk",
-  "sha256": "1A8EE1E7FDCF5E5BE8A1F58ED61A0AAE3A0DD9FC9D463CA796683162342CFF81",
-  "changelog": "BEEEEEEEER"
+  "versionCode": 24,
+  "versionName": "1.23",
+  "apkUrl": "https://github.com/oloccufier-sketch/askim-releases/releases/download/v1.23/app-debug.apk",
+  "sha256": "ba6ef632f42d15d9bf4048a66d2fe459e854efd6d3344986490c28feda5ecb5c",
+  "changelog": "MOVIE"
 }
